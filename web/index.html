@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#10131d">
+  <title>xxxxx AI — Painel</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="top">
+    <div><p class="eyebrow">PROJETO PESSOAL</p><h1>xxxxx AI</h1><p class="muted">Painel privado de desenvolvimento</p></div>
+    <span class="status">Fundação em andamento</span>
+  </header>
+  <main>
+    <section class="hero card">
+      <div><p class="eyebrow">VISÃO GERAL</p><h2>Construindo por etapas</h2><p class="muted">Acompanhe módulos, registre testes e anote o que foi feito.</p></div>
+      <div class="progress-wrap"><strong id="progress-label">0% concluído</strong><div class="track"><div id="progress-bar"></div></div></div>
+    </section>
+    <section><h2>Módulos</h2><div id="modules" class="modules"></div></section>
+    <section class="card"><h2>Diário de desenvolvimento</h2><label for="entry">O que foi feito ou precisa ser corrigido?</label><textarea id="entry" rows="4" placeholder="Escreva uma anotação..."></textarea><div class="actions"><button id="save">Salvar anotação</button><button class="secondary" id="export">Exportar diário</button></div><ul id="diary" class="diary"></ul></section>
+    <section class="notice"><strong>Limite desta versão:</strong> o painel registra o progresso manualmente. Ele não treina modelos nem atualiza o GitHub automaticamente. O motor neural atual é apenas uma demonstração didática XOR.</section>
+  </main>
+  <footer>xxxxx AI · dados deste painel ficam neste navegador</footer>
+  <script src="app.js"></script>
+</body>
+</html>
