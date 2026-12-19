@@ -20,6 +20,7 @@
       <nav class="side-nav" aria-label="Navegação principal">
         <button class="nav-link active" data-view="inicio"><span>⌂</span> Visão geral</button>
         <button class="nav-link" data-view="mente"><span>◎</span> Mente neural</button>
+        <button class="nav-link" data-view="game-lab"><span>⌖</span> Aprender jogando</button>
         <button class="nav-link" data-view="modulos"><span>◈</span> Módulos</button>
         <button class="nav-link" data-view="aprendizado"><span>⌁</span> Aprendizado</button>
         <button class="nav-link" data-view="multimidia"><span>▧</span> Multimídia</button>
@@ -74,6 +75,25 @@
       </section>
 
       <section class="view" id="view-mente"><div class="page-title"><div class="eyebrow">NÚCLEO COMPUTACIONAL</div><h1>Mente <span class="gradient-text">neural</span></h1><p>O primeiro núcleo da xxxxx AI é uma rede neural pequena, feita para estudar entradas, pesos, ativações e aprendizado.</p></div><div class="mind-layout"><div class="panel neural-panel"><div class="panel-heading"><div><div class="eyebrow">REDE DIDÁTICA</div><h3>Fluxo de processamento</h3></div><span class="tag tag-progress">IMPLEMENTADO</span></div><div class="network-viz"><div class="layer"><small>ENTRADA</small><i></i><i></i></div><div class="connections">⋰ ⋱<br>⋱ ⋰<br>⋰ ⋱</div><div class="layer hidden-layer"><small>CAMADA OCULTA</small><i></i><i></i><i></i><i></i></div><div class="connections">⋰ ⋱<br>⋱ ⋰<br>⋰ ⋱</div><div class="layer"><small>SAÍDA</small><i></i></div></div><p class="viz-caption">Representação ilustrativa de uma rede feedforward com retropropagação.</p></div><div class="panel"><div class="eyebrow">ESTADO ATUAL</div><h3>Motor neural v0.1</h3><ul class="detail-list"><li><span>Arquitetura</span><b>Feedforward</b></li><li><span>Ativação</span><b>Sigmoid</b></li><li><span>Treinamento</span><b>Backpropagation</b></li><li><span>Experimento</span><b>XOR</b></li><li><span>Bibliotecas externas</span><b>Nenhuma</b></li></ul><div class="notice-box">Este motor é didático. Ainda não entende linguagem natural e não é um modelo conversacional.</div></div></div></section>
+
+
+      <section class="view" id="view-game-lab">
+        <div class="page-title"><div class="eyebrow">AMBIENTE DE TREINO CONTROLADO</div><h1>Aprender <span class="gradient-text">jogando</span></h1><p>Um agente simples aprende a encontrar o objetivo em um pequeno mapa. Ele testa ações, recebe recompensas e ajusta sua tabela de valores (Q-learning).</p></div>
+        <div class="game-lab-grid">
+          <div class="panel game-panel">
+            <div class="panel-heading"><div><div class="eyebrow">MUNDO DE TESTE 5 × 5</div><h3>Exploração do cenário</h3></div><span class="tag tag-progress" id="agent-status">PRONTO</span></div>
+            <div id="game-grid" class="game-grid" role="img" aria-label="Mapa de treinamento do agente"></div>
+            <div class="game-legend"><span>🤖 Agente</span><span>🏁 Objetivo</span><span>⬛ Obstáculo</span><span>· Caminho</span></div>
+            <div class="game-controls"><button class="primary-btn" id="game-step">Um passo →</button><button class="ghost-btn" id="game-train">Treinar 25 rodadas</button><button class="ghost-btn" id="game-reset">Reiniciar</button></div>
+            <p class="viz-caption" id="game-message" aria-live="polite">O agente ainda não começou. Treine ou avance um passo para observar.</p>
+          </div>
+          <div class="panel game-stats">
+            <div class="eyebrow">APRENDIZADO DO AGENTE</div><h3>O que ele está aprendendo</h3>
+            <ul class="detail-list"><li><span>Algoritmo</span><b>Q-learning</b></li><li><span>Ambiente</span><b>Grade simulada</b></li><li><span>Ações</span><b>Cima / baixo / lados</b></li><li><span>Rodadas concluídas</span><b id="game-episodes">0</b></li><li><span>Passos na rodada</span><b id="game-moves">0</b></li><li><span>Taxa de exploração</span><b id="game-epsilon">100%</b></li></ul>
+            <div class="notice-box">Este é um experimento real de aprendizado por reforço dentro de um jogo de grade criado para testes. O agente aprende neste mapa; ainda não enxerga nem controla jogos externos.</div>
+          </div>
+        </div>
+      </section>
 
       <section class="view" id="view-modulos"><div class="page-title"><div class="eyebrow">MAPA DE CAPACIDADES</div><h1>Arquitetura de <span class="gradient-text">módulos</span></h1><p>Cada capacidade será desenvolvida e testada separadamente antes de ser integrada ao sistema.</p></div><div class="cards-grid" id="module-cards"></div></section>
 
