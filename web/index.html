@@ -3,25 +3,88 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <meta name="theme-color" content="#10131d">
-  <title>xxxxx AI — Painel</title>
+  <meta name="theme-color" content="#070a18">
+  <meta name="description" content="Painel privado de desenvolvimento da xxxxx AI.">
+  <title>xxxxx AI — Neural Lab</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <header class="top">
-    <div><p class="eyebrow">PROJETO PESSOAL</p><h1>xxxxx AI</h1><p class="muted">Painel privado de desenvolvimento</p></div>
-    <span class="status">Fundação em andamento</span>
-  </header>
-  <main>
-    <section class="hero card">
-      <div><p class="eyebrow">VISÃO GERAL</p><h2>Construindo por etapas</h2><p class="muted">Acompanhe módulos, registre testes e anote o que foi feito.</p></div>
-      <div class="progress-wrap"><strong id="progress-label">0% concluído</strong><div class="track"><div id="progress-bar"></div></div></div>
-    </section>
-    <section><h2>Módulos</h2><div id="modules" class="modules"></div></section>
-    <section class="card"><h2>Diário de desenvolvimento</h2><label for="entry">O que foi feito ou precisa ser corrigido?</label><textarea id="entry" rows="4" placeholder="Escreva uma anotação..."></textarea><div class="actions"><button id="save">Salvar anotação</button><button class="secondary" id="export">Exportar diário</button></div><ul id="diary" class="diary"></ul></section>
-    <section class="notice"><strong>Limite desta versão:</strong> o painel registra o progresso manualmente. Ele não treina modelos nem atualiza o GitHub automaticamente. O motor neural atual é apenas uma demonstração didática XOR.</section>
-  </main>
-  <footer>xxxxx AI · dados deste painel ficam neste navegador</footer>
+  <div class="ambient ambient-a"></div><div class="ambient ambient-b"></div>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <a class="brand" href="#inicio"><span class="brand-mark"><i></i><i></i><i></i></span><span><b>xxxxx <em>AI</em></b><small>NEURAL LAB</small></span></a>
+      <div class="side-label">WORKSPACE</div>
+      <nav class="side-nav" aria-label="Navegação principal">
+        <button class="nav-link active" data-view="inicio"><span>⌂</span> Visão geral</button>
+        <button class="nav-link" data-view="mente"><span>◎</span> Mente neural</button>
+        <button class="nav-link" data-view="modulos"><span>◈</span> Módulos</button>
+        <button class="nav-link" data-view="aprendizado"><span>⌁</span> Aprendizado</button>
+        <button class="nav-link" data-view="multimidia"><span>▧</span> Multimídia</button>
+        <button class="nav-link" data-view="roadmap"><span>☷</span> Roadmap</button>
+      </nav>
+      <div class="side-label side-label-bottom">SISTEMA</div>
+      <div class="system-card"><span class="live-dot"></span><span><b>Ambiente local</b><small>Controle manual do projeto</small></span><span class="pulse"></span></div>
+      <div class="sidebar-bottom"><div class="mini-orbit"><span></span></div><b>xxxxx AI</b><small>Aprender. Evoluir. Criar.</small><small class="version">BUILD 0.2 · DEV</small></div>
+    </aside>
+
+    <main class="main-area" id="inicio">
+      <header class="topbar">
+        <div class="crumb"><span class="crumb-dot"></span> Workspace <span>/</span> <b id="crumb-name">Visão geral</b></div>
+        <div class="top-actions"><span class="private-pill">◉ PRIVADO</span><button class="icon-btn" id="motion-toggle" title="Pausar animações">Ⅱ</button><div class="avatar">X</div></div>
+      </header>
+
+      <section class="view active-view" id="view-inicio">
+        <div class="hero-grid">
+          <div class="hero-copy reveal">
+            <div class="eyebrow"><span class="spark">✦</span> PROJETO DE INTELIGÊNCIA ARTIFICIAL <span class="tiny-line"></span></div>
+            <h1>Uma mente em<br><span class="gradient-text">construção.</span></h1>
+            <p class="hero-lead">Um laboratório pessoal para desenvolver uma inteligência artificial multimodal, módulo por módulo, com evolução documentada e testes reais.</p>
+            <div class="hero-actions"><button class="primary-btn" data-go="mente">Explorar mente neural <span>↗</span></button><button class="ghost-btn" data-go="roadmap">Ver planejamento <span>→</span></button></div>
+            <div class="hero-foot"><span><i class="live-dot"></i> DESENVOLVIMENTO ATIVO</span><span>BUILD 0.2.0</span></div>
+          </div>
+          <div class="neural-art reveal">
+            <div class="art-ring ring-one"></div><div class="art-ring ring-two"></div><div class="art-ring ring-three"></div>
+            <div class="neural-core"><div class="core-glow"></div><div class="brain-symbol">✺</div><span class="core-label">NEURAL<br>CORE</span></div>
+            <span class="orbit-node node-a">01 <small>INPUT</small></span><span class="orbit-node node-b">02 <small>PROCESS</small></span><span class="orbit-node node-c">03 <small>LEARN</small></span>
+            <div class="art-caption"><span class="live-dot"></span> VISUALIZAÇÃO CONCEITUAL <small>não representa treinamento em tempo real</small></div>
+          </div>
+        </div>
+
+        <div class="section-heading"><div><div class="eyebrow">CENTRAL DE CONTROLE</div><h2>Visão do projeto</h2></div><span class="section-note">Dados atualizados neste navegador</span></div>
+        <div class="stats-grid">
+          <article class="stat-card"><div class="stat-top"><span>ETAPAS CONCLUÍDAS</span><span class="stat-icon purple">◈</span></div><strong id="progress-number">1<span>/6</span></strong><div class="stat-bottom"><div class="meter"><i id="progress-meter"></i></div><small id="progress-caption">17% do roadmap</small></div></article>
+          <article class="stat-card"><div class="stat-top"><span>MÓDULOS EM DESENVOLVIMENTO</span><span class="stat-icon cyan">⌘</span></div><strong id="active-count">1</strong><div class="stat-bottom"><span class="status-text"><i class="live-dot"></i> Fundação inicial</span></div></article>
+          <article class="stat-card"><div class="stat-top"><span>REGISTROS NO DIÁRIO</span><span class="stat-icon pink">⌁</span></div><strong id="diary-count">0</strong><div class="stat-bottom"><span class="status-text">Anotações locais</span></div></article>
+          <article class="stat-card"><div class="stat-top"><span>VERSÃO DO PROJETO</span><span class="stat-icon blue">⌬</span></div><strong class="version-number">0.2.0</strong><div class="stat-bottom"><span class="status-text">Protótipo educacional</span></div></article>
+        </div>
+
+        <div class="content-grid">
+          <section class="panel module-panel"><div class="panel-heading"><div><div class="eyebrow">ARQUITETURA</div><h3>Áreas da inteligência</h3></div><button class="text-btn" data-go="modulos">Ver módulos ↗</button></div><div class="module-list">
+            <div class="module-row"><span class="module-icon purple">◎</span><div><b>Mente neural</b><small>Rede didática e experimentos</small></div><span class="tag tag-progress">BASE CRIADA</span></div>
+            <div class="module-row"><span class="module-icon cyan">文</span><div><b>Processamento de texto</b><small>Tokenização e linguagem</small></div><span class="tag tag-planned">PLANEJADO</span></div>
+            <div class="module-row"><span class="module-icon pink">▧</span><div><b>Visão e imagens</b><small>Análise visual multimodal</small></div><span class="tag tag-planned">PLANEJADO</span></div>
+            <div class="module-row"><span class="module-icon blue">♫</span><div><b>Áudio e voz</b><small>Fala para texto e síntese</small></div><span class="tag tag-planned">PLANEJADO</span></div>
+          </div></section>
+          <section class="panel activity-panel"><div class="panel-heading"><div><div class="eyebrow">REGISTRO</div><h3>Últimas atividades</h3></div><span class="activity-live">LOCAL</span></div><div id="activity-list" class="activity-list"><div class="empty-activity"><span>✧</span><b>Seu laboratório está pronto.</b><small>As anotações que você salvar aparecerão aqui.</small></div></div><button class="wide-ghost" data-go="aprendizado">Abrir diário de desenvolvimento →</button></section>
+        </div>
+        <div class="bottom-banner"><div class="banner-orb">✧</div><div><b>Grandes sistemas começam com pequenos experimentos.</b><small>O próximo passo é evoluir a base neural com testes reproduzíveis.</small></div><button class="banner-btn" data-go="roadmap">Ver próximos passos ↗</button></div>
+      </section>
+
+      <section class="view" id="view-mente"><div class="page-title"><div class="eyebrow">NÚCLEO COMPUTACIONAL</div><h1>Mente <span class="gradient-text">neural</span></h1><p>O primeiro núcleo da xxxxx AI é uma rede neural pequena, feita para estudar entradas, pesos, ativações e aprendizado.</p></div><div class="mind-layout"><div class="panel neural-panel"><div class="panel-heading"><div><div class="eyebrow">REDE DIDÁTICA</div><h3>Fluxo de processamento</h3></div><span class="tag tag-progress">IMPLEMENTADO</span></div><div class="network-viz"><div class="layer"><small>ENTRADA</small><i></i><i></i></div><div class="connections">⋰ ⋱<br>⋱ ⋰<br>⋰ ⋱</div><div class="layer hidden-layer"><small>CAMADA OCULTA</small><i></i><i></i><i></i><i></i></div><div class="connections">⋰ ⋱<br>⋱ ⋰<br>⋰ ⋱</div><div class="layer"><small>SAÍDA</small><i></i></div></div><p class="viz-caption">Representação ilustrativa de uma rede feedforward com retropropagação.</p></div><div class="panel"><div class="eyebrow">ESTADO ATUAL</div><h3>Motor neural v0.1</h3><ul class="detail-list"><li><span>Arquitetura</span><b>Feedforward</b></li><li><span>Ativação</span><b>Sigmoid</b></li><li><span>Treinamento</span><b>Backpropagation</b></li><li><span>Experimento</span><b>XOR</b></li><li><span>Bibliotecas externas</span><b>Nenhuma</b></li></ul><div class="notice-box">Este motor é didático. Ainda não entende linguagem natural e não é um modelo conversacional.</div></div></div></section>
+
+      <section class="view" id="view-modulos"><div class="page-title"><div class="eyebrow">MAPA DE CAPACIDADES</div><h1>Arquitetura de <span class="gradient-text">módulos</span></h1><p>Cada capacidade será desenvolvida e testada separadamente antes de ser integrada ao sistema.</p></div><div class="cards-grid" id="module-cards"></div></section>
+
+      <section class="view" id="view-aprendizado"><div class="page-title"><div class="eyebrow">MEMÓRIA DE DESENVOLVIMENTO</div><h1>Diário de <span class="gradient-text">aprendizado</span></h1><p>Registre decisões, testes, erros e melhorias. Os registros ficam neste navegador.</p></div><div class="panel diary-editor"><label for="entry-title">Título da anotação</label><input id="entry-title" maxlength="80" placeholder="Ex.: Primeiro teste do motor neural"><label for="entry-text">O que aconteceu?</label><textarea id="entry-text" rows="5" placeholder="Descreva o que foi feito, o resultado e o que falta corrigir..."></textarea><button class="primary-btn" id="save-entry">Salvar no diário <span>＋</span></button></div><div class="panel diary-history"><div class="panel-heading"><h3>Histórico</h3><button class="text-btn" id="export-diary">Exportar registros ↓</button></div><div id="diary-items" class="diary-items"><p class="muted">Nenhuma anotação registrada ainda.</p></div></div></section>
+
+      <section class="view" id="view-multimidia"><div class="page-title"><div class="eyebrow">CAPACIDADES MULTIMODAIS</div><h1>Laboratório <span class="gradient-text">multimídia</span></h1><p>Planejamento dos módulos de visão computacional e áudio. Estes recursos ainda não estão implementados.</p></div><div class="cards-grid"><article class="feature-card"><span class="feature-symbol cyan">▧</span><h3>Visão computacional</h3><p>Futuro módulo para interpretar imagens usando um modelo visual adequado ao hardware disponível.</p><span class="tag tag-planned">PLANEJADO</span></article><article class="feature-card"><span class="feature-symbol pink">♫</span><h3>Reconhecimento de voz</h3><p>Estudar conversão de fala em texto, com controles claros de privacidade e processamento.</p><span class="tag tag-planned">PLANEJADO</span></article><article class="feature-card"><span class="feature-symbol purple">◖</span><h3>Síntese de voz</h3><p>Futura saída falada para respostas e leitura de conteúdo.</p><span class="tag tag-planned">PLANEJADO</span></article></div></section>
+
+      <section class="view" id="view-roadmap"><div class="page-title"><div class="eyebrow">PLANO DE EVOLUÇÃO</div><h1>Roadmap do <span class="gradient-text">projeto</span></h1><p>Marque as etapas conforme forem realmente concluídas. O painel salva seu progresso localmente.</p></div><div class="panel roadmap-panel"><div id="roadmap-list"></div></div></section>
+      <footer><span>xxxxx AI <i>·</i> Neural Lab</span><span>Protótipo privado de desenvolvimento · 2026</span></footer>
+    </main>
+  </div>
   <script src="app.js"></script>
 </body>
 </html>
