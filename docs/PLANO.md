@@ -1,44 +1,48 @@
-# Plano de desenvolvimento — xxxxx AI
+# xxxxx AI — Arquitetura e planejamento
 
-## Objetivo
-Construir, em etapas, um projeto pessoal de IA com interfaces web e Android. O desenvolvimento começa com fundamentos pequenos, verificáveis e testáveis.
+## Visão
+Projeto pessoal e privado para estudar e construir uma IA multimodal, com desenvolvimento incremental e testes verificáveis. A arquitetura separa interface, motor, dados e adaptadores de modelos para que cada parte possa evoluir sem reescrever o sistema inteiro.
 
-## Etapas
+## Estado real da versão 0.2
+- Motor neural educacional em Python: implementado.
+- Demonstração XOR: implementada.
+- Painel web responsivo com animações e navegação: implementado.
+- Diário e progresso: armazenados localmente no navegador.
+- Modelo de linguagem conversacional: ainda não implementado.
+- Visão computacional, áudio e aplicativo Android: planejados, não implementados.
 
-1. **Fundação (em andamento)**
-   - Estrutura do repositório
-   - Motor neural didático
-   - Demonstração XOR
-   - Painel local de acompanhamento
+## Arquitetura proposta
+```
+xxxxx-ai/
+├── engine/       # fundamentos e experimentos neurais
+├── web/          # painel de controle local
+├── docs/         # arquitetura, decisões e roadmap
+├── tests/        # testes automatizados futuros
+└── android/      # aplicativo futuro
+```
 
-2. **Texto**
-   - Preparar processamento de texto
-   - Estudar tokenização, vocabulário e conjuntos de dados
-   - Criar testes reproduzíveis antes de treinar modelos maiores
+### Camadas futuras
+1. **Interface** — painel web e aplicativo Android.
+2. **Orquestração** — recebe solicitações e direciona para o módulo adequado.
+3. **Modelos** — adaptadores para modelos de texto, visão e áudio.
+4. **Memória e dados** — armazenamento local, histórico e conjuntos de treinamento autorizados.
+5. **Avaliação** — testes, métricas, logs e comparação de versões.
 
-3. **Interface de conversa**
-   - Criar uma interface web
-   - Separar interface, lógica e armazenamento
-   - Exibir claramente quando uma resposta é gerada por regra, modelo local ou serviço externo
+## Roadmap
+1. Fundação: estrutura, motor didático, demonstração XOR e painel.
+2. Linguagem: tokenização, preparação de dados e experimentos com modelos pequenos.
+3. Conversa: interface e integração com um modelo de linguagem selecionado.
+4. Visão: seleção e integração de modelo visual compatível com o hardware.
+5. Áudio: reconhecimento e síntese de voz.
+6. Android: aplicativo móvel, armazenamento e testes de desempenho.
 
-4. **Imagem**
-   - Pesquisar opções de modelos visuais que possam ser executados no hardware disponível
-   - Criar um módulo de análise de imagens somente depois de escolher e testar o modelo
+## Critérios técnicos
+- Não misturar dados de usuário com código-fonte.
+- Nunca armazenar chaves de API no repositório.
+- Registrar requisitos de memória, armazenamento e processamento antes de escolher modelos.
+- Criar testes para cada módulo antes da integração.
+- Distinguir claramente funções implementadas, experimentais e planejadas.
+- Priorizar execução local quando viável; qualquer serviço externo deve ser identificado e configurado conscientemente.
 
-5. **Áudio**
-   - Avaliar reconhecimento de fala e síntese de voz
-   - Implementar controles de permissão e processamento
-
-6. **Android**
-   - Criar aplicativo Android após definir a arquitetura e os requisitos mínimos
-   - Testar desempenho e armazenamento no aparelho
-
-## Critérios de qualidade
-- Cada módulo deve ter instruções de execução.
-- Incluir testes para evitar regressões.
-- Não afirmar que uma função existe antes de estar implementada e testada.
-- Não enviar dados privados para serviços externos sem uma decisão explícita.
-- Registrar limitações de desempenho e requisitos de hardware.
-
-## Limite desta versão
-O motor atual é uma rede neural pequena para fins didáticos. Ele não entende linguagem natural e não processa imagens ou áudio.
+## Painel web
+Abra `web/index.html` em um navegador moderno. O painel não exige servidor para a versão atual. Progresso e diário usam localStorage e não sincronizam automaticamente com GitHub.
